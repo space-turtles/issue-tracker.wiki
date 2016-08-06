@@ -1,2 +1,12 @@
 ### app.js
 Contains the application initialization code and the top-level controller. Typically should be very small (<100 lines), even in 100k+ lines front-ends. Contains logic that doesn't really fit anywhere else as well as application configuration stuff.
+
+
+### abc-controller.js
+Controllers contain presentation level logic. They should be fairly small and serve mostly to wire the user interface elements to Services that do the actual business logic.
+
+### abc-directive.js
+Directives are encapsulated components / widgets.
+
+### abc-service.js
+Calls the server backend, handles REST, etc.
