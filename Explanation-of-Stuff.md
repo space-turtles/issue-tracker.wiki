@@ -9,4 +9,4 @@ Controllers contain presentation level logic. They should be fairly small and se
 Directives are encapsulated components / widgets.
 
 ### abc-service.js
-Calls the server backend, handles REST, etc.
+Services handle the business logic of the front-end. It also calls the server backend, handling REST communication, etc. Services are SINGLETONS.
