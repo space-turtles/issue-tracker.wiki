@@ -1,5 +1,7 @@
 ### app.js
 Contains the application initialization code and the top-level controller. Typically should be very small (<100 lines), even in 100k+ lines front-ends. Contains logic that doesn't really fit anywhere else as well as application configuration stuff.
+* `.constant('baseImagePath', '/images/')` - creates a variable with a path prefix so if you need to refer to images in code, you don't litter it with relative file paths.
+* `.config(['$stateProvider', '$urlRouterProvider'....` - sets up the initial page to load, as well as declaring the use of html5 mode (using normal paths vs `#`).
 
 ### abc-controller.js
 Controllers contain presentation level logic. They should be fairly small and serve mostly to wire the user interface elements to Services that do the actual business logic. Controllers are automatically created and destroyed when pages change.
