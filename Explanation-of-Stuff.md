@@ -1,0 +1,2 @@
+### app.js
+Contains the application initialization code and the top-level controller. Typically should be very small (<100 lines), even in 100k+ lines front-ends. Contains logic that doesn't really fit anywhere else as well as application configuration stuff.
