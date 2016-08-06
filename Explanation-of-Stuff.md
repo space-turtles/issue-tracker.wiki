@@ -10,3 +10,6 @@ Directives are encapsulated components / widgets.
 
 ### abc-service.js
 Services handle the business logic of the front-end. It also calls the server backend, handling REST communication, etc. Services are SINGLETONS.
+
+### scss
+The scss folder contains all CSS code. `base`, `bourbon`, and `neat` are part of the [Bourbon](http://bourbon.io/) Sass toolkit. Bourbon provides several mixins that handle web prefixes, and Neat provides a Sass grid framework.
