@@ -1,3 +1,7 @@
+### Notes:
+* Ignore the `public` folder - that's the "compiled" code for the frontend. You'll want to look / edit at code from the `frontend/app` folder.
+
+
 ### app.js
 Contains the application initialization code and the top-level controller. Typically should be very small (<100 lines), even in 100k+ lines front-ends. Contains logic that doesn't really fit anywhere else as well as application configuration stuff.
 * `.constant('baseImagePath', '/images/')` - creates a variable with a path prefix so if you need to refer to images in code, you don't litter it with relative file paths.
